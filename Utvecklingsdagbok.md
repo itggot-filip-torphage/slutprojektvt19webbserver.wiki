@@ -1,3 +1,33 @@
+# 2019-05-02
+
+## Vad har jag gjort?
+
+* Har fixat den stabila versionen och försökt att få `store_data()` till att vara generell och generera automatiskt.
+
+## Vad har gått mindre bra?
+
+* Glömde publisera min lokala branch från hemma så var tvungen att arbeta på annat och vänta med det som ligger hemma. Tar för lång tid att implementera igen.
+
+## Vad ska jag göra nästa gång?
+
+* Fixa `Model` klassen och göra alla andra klasser att använda den.
+
+
+# 2019-05-01
+
+## Vad har jag gjort
+
+* Fått programmet att fungera korrekt, att lägga till pages automatiskt när dokumentet skapas. Kan också skapa document och lägga till användare korrekt nu.
+
+## Vad har gått mindre bra?
+
+* Strukturen på mitt program är inte optimalt och det märks när jag nu har börjat med att implementera Model's singletons in i alla andra klasser.
+
+## Vad ska jag göra nästa gång?
+
+* Ska kolla på strukturen så som jag har kommit hittills och justera behöver utifrån det. Ska också dubbelkolla hur jag ska göra med läraren, att checka av hur jag ligger jämförelse med hur de som läser programmering 2 ligger.
+
+
 # 2019-04-04
 
 ## Vad har jag gjort?
