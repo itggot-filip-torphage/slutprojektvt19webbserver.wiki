@@ -13,6 +13,36 @@
 * Lämna in.
 
 
+# 2019-05-09
+
+## Vad har jag gjort?
+
+* Lagt till en check för att se till att varje kolumn finns innan man gör kallar på get, create, all, etc.
+
+## Vad har gått mindre bra?
+
+* Att hitta ett sätt att inte skriva det på varje funktion, ser inte snyggt ut.
+
+## Vad ska jag göra nästa gång?
+
+* Visa resultatet för Daniel.
+
+
+# 2019-05-08
+
+## Vad har jag gjort?
+
+* Lagt till funktion så man kan radera dokument. Att databasen skapas dynamiskt utifrån models filerna. Har lagt till tester, för skapande och inloggande för användare + dokument.
+
+## Vad har gått mindre bra?
+
+* Att få till testerna på ett smidigt sätt.
+
+## Vad ska jag göra nästa gång?
+
+* Bättre felhantering.
+
+
 # 2019-05-02
 
 ## Vad har jag gjort?
