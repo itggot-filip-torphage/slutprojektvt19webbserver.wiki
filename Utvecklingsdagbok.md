@@ -1,3 +1,18 @@
+# 2019-05-10
+
+## Vad har jag gjort?
+
+* Skapat ER-diagram. Fixat bugfixar. Lagt till support för debug inbyggt i vscode precis när jag är färdig.
+
+## Vad har gått mindre bra?
+
+* Att lägga i fas med utveckligsdagbok?
+
+## Vad ska jag göra nästa gång?
+
+* Lämna in.
+
+
 # 2019-05-02
 
 ## Vad har jag gjort?
