@@ -63,6 +63,23 @@
 * polish, planerar inte att lägga till några stora funktioner efter nu. 
 
 
+# 2019-05-06
+
+## Vad har jag gjort?
+
+* Flyttat alla `db.execute` till en Model klass. Har ändrat alla andra ställen för att gå allt baseras runt Model klassen.
+* Databasen byggs nu upp ifrån dess respektive klasser. Kolumner och argument finns inskrivna i klasserna. 
+
+## Vad har gått mindre bra?
+
+* Att hålla koll på hur jag skulle designa klass metoderna som finns i Model för att få allt att fungera. 
+
+## Vad ska jag göra nästa gång?
+
+* buggfixar. 
+* Undvika komplicerade funktioner i alla models klassur utom just Model. Som User, Document, etc. 
+
+
 # 2019-05-02
 
 ## Vad har jag gjort?
