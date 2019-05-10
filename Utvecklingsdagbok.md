@@ -43,6 +43,26 @@
 * Bättre felhantering.
 
 
+# 2019-05-07
+
+## Vad har jag gjort?
+
+* Ändrade till consistent naming convention. under_score
+* Lade till license.slim som saknades. 
+* Ändrade så man måste sätta in de flest fält i alla form fields. Det krävdes innan också men fanns ingenting som stoppade en från att skicka in tomt ändå innan. 
+* Posts kan nu ha egna valda bilder. 
+* Signup är nu i app.rb.
+* Bugfixar, mesta med databasen. 
+
+## Vad har gått mindre bra?
+
+* hålla koll på Bugfixar som uppstår. Ett stort problem var att ändra till consistent naming convention.. 
+
+## Vad ska jag göra nästa gång?
+
+* polish, planerar inte att lägga till några stora funktioner efter nu. 
+
+
 # 2019-05-02
 
 ## Vad har jag gjort?
