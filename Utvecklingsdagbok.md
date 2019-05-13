@@ -99,7 +99,10 @@
 
 ## Vad har jag gjort
 
-* Fått programmet att fungera korrekt, att lägga till pages automatiskt när dokumentet skapas. Kan också skapa document och lägga till användare korrekt nu.
+* Fått programmet att fungera korrekt för tillfället
+* Kan lägga till användare korrekt nu.
+* Kan, när man är inloggad, skapa dokument nu.
+* Pages läggs nu till automatiskt när dokumentet skapas.
 
 ## Vad har gått mindre bra?
 
